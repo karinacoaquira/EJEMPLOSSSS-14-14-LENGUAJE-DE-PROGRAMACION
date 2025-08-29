@@ -1,0 +1,5 @@
+print("Cadena:", "MANOS INGENIOSAS")
+print("len(...) =", len("MANOS INGENIOSAS"))
+print("range(len(...)) =", range(len("MANOS INGENIOSAS")))
+print("list(range(...)) =", list(range(len("MANOS INGENIOSAS"))))
+print()
